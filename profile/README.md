@@ -17,7 +17,17 @@ TatSeek provides a public, read-only JSON API for searching the catalogue. No AP
 - [API and agent integration guide](https://tatseek.com/for-ai-agents/)
 - [OpenAPI documentation](https://tatseek.com/for-ai-agents/openapi/)
 
-This GitHub organization is the home for TatSeek developer documentation and integration examples as they become available.
+## Build with TatSeek
+
+| Start here | What you will find |
+|---|---|
+| [TatSeek API](https://github.com/tatseek-tattoo/tatseek-api) | Quick start, OpenAPI, working Python / JavaScript / shell examples, and an AI-agent integration guide |
+| [TatSeek Ontology](https://github.com/tatseek-tattoo/tatseek-ontology) | A portable vocabulary, JSON Schema, concept definitions, composition and confidence rules, and a vocabulary checker |
+
+Both repositories document the service that is live today. Try a small request,
+follow the original result links, and tell us what would make an integration
+more useful. We welcome bug reports, reasoned criticism, vocabulary proposals
+and collaboration through each repository's Issues and pull requests.
 
 Tattoo photographs belong to their respective artists and rights holders. Public API access does not grant a licence to reuse the images.
 
