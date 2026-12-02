@@ -14,8 +14,10 @@
 
 TatSeek provides a public, read-only JSON API for searching the catalogue. No API key or sign-up is required. Search by style, subject, placement and city, and keep the credited source links with your results.
 
+- [For developers](https://tatseek.com/developers/) — API, MCP server and this organisation's code on one page
 - [API and agent integration guide](https://tatseek.com/for-ai-agents/)
 - [OpenAPI documentation](https://tatseek.com/for-ai-agents/openapi/)
+- MCP server `https://tatseek.com/mcp`, listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=com.tatseek%2Ftatseek) as `com.tatseek/tatseek`
 
 ## Build with TatSeek
 
