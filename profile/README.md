@@ -9,6 +9,7 @@
 - [Tattoo catalogue](https://tatseek.com/tattoo-catalog/) — discover real work and different artistic approaches.
 - [Tattoo guides](https://tatseek.com/tattoo-guides/) — learn about styles and prepare for your next tattoo.
 - [Why TatSeek](https://tatseek.com/why-tatseek/) — learn how our approach connects inspiration with artist discovery.
+- Reddit: [u/TatSeek-com](https://www.reddit.com/user/TatSeek-com/)
 
 ## For developers and AI agents
 
