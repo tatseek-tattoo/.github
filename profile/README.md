@@ -18,12 +18,17 @@ TatSeek provides a public, read-only JSON API for searching the catalogue. No AP
 - [API and agent integration guide](https://tatseek.com/for-ai-agents/)
 - [OpenAPI documentation](https://tatseek.com/for-ai-agents/openapi/)
 - MCP server `https://tatseek.com/mcp`, listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=com.tatseek%2Ftatseek) as `com.tatseek/tatseek`
+- [Tattoo ink label check (EU)](https://github.com/tatseek-tattoo/tattoo-ink-eu-check) — open pigment list and a one-file checker
+- [Agent-ready website](https://github.com/tatseek-tattoo/agent-ready-website) — how this site serves AI assistants, with templates
 
 ## Build with TatSeek
 
 | Start here | What you will find |
 |---|---|
 | [TatSeek API](https://github.com/tatseek-tattoo/tatseek-api) | Quick start, OpenAPI, working Python / JavaScript / shell examples, and an AI-agent integration guide |
+| [TatSeek Ontology](https://github.com/tatseek-tattoo/tatseek-ontology) | The closed tattoo vocabulary behind every filter: axes, terms, aliases, with a validator |
+| [Tattoo ink EU check](https://github.com/tatseek-tattoo/tattoo-ink-eu-check) | Is a pigment on an ink label restricted in the EU? Open list and a one-file checker |
+| [Agent-ready website](https://github.com/tatseek-tattoo/agent-ready-website) | What made AI assistants send people to a small site, with copy-ready templates |
 
 These resources help you connect to the hosted TatSeek service. Try a small request,
 follow the original result links, and tell us what would make an integration

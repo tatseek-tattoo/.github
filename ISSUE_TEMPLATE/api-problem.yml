@@ -1,0 +1,33 @@
+name: API or MCP problem
+description: A response, filter, example or MCP tool that does not behave as documented.
+labels: ["api"]
+body:
+  - type: input
+    id: request
+    attributes:
+      label: Request
+      description: Endpoint with its parameters, or the MCP tool name with its arguments.
+      placeholder: GET https://tatseek.com/api/v1/search?q=fine+line+rose&limit=2
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When (UTC)
+      placeholder: 2026-12-10 14:05
+  - type: input
+    id: status
+    attributes:
+      label: HTTP status or MCP error
+      placeholder: "200 / 400 / 429 / tool error text"
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed
+      description: The field that looks wrong, what you expected, and what came back. Keep it small; no bulk dumps.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: TatSeek page that helps reproduce it (optional)

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Copyright, removal or personal data
+    url: https://tatseek.com/contact/
+    about: Please do not post photos or personal details in a public issue. Use the contact and removal form on TatSeek.
+  - name: Live API and MCP documentation
+    url: https://tatseek.com/developers/
+    about: Start page for the API, the MCP server and this organisation's repositories.

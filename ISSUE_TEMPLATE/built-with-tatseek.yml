@@ -1,0 +1,22 @@
+name: Built with TatSeek
+description: Tell us about an app, agent or experiment that uses the TatSeek API or MCP server.
+labels: ["showcase"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project name and link
+    validations:
+      required: true
+  - type: dropdown
+    id: uses
+    attributes:
+      label: What it uses
+      multiple: true
+      options: [JSON API, MCP server, Agent pages, Vocabulary file, Ink label check]
+  - type: textarea
+    id: about
+    attributes:
+      label: What it does and what would make TatSeek more useful for it
+    validations:
+      required: true

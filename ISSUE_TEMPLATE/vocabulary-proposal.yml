@@ -1,0 +1,32 @@
+name: Vocabulary proposal
+description: A missing term, a confusing distinction, a synonym or a wrong relation in the TatSeek vocabulary.
+labels: ["vocabulary"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change
+      options:
+        - New concept (no existing code fits)
+        - Synonym or alias for an existing code
+        - Translation
+        - Wrong parent / relation
+        - A tag on a specific photo looks wrong
+    validations:
+      required: true
+  - type: input
+    id: axis
+    attributes:
+      label: Axis
+      placeholder: style / subject / placement / technique / mood / scan axis
+  - type: textarea
+    id: what
+    attributes:
+      label: What a person would search for, and which existing code falls short
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Public examples
+      description: Links to public pages (TatSeek or elsewhere). Do not upload photos.
