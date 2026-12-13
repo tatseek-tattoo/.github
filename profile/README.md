@@ -8,6 +8,8 @@
 
 - [Tattoo catalogue](https://tatseek.com/tattoo-catalog/) — discover real work and different artistic approaches.
 - [Tattoo guides](https://tatseek.com/tattoo-guides/) — learn about styles and prepare for your next tattoo.
+- [Japanese tattoo meanings](https://tatseek.com/tattoo-article/japanese-tattoo-meanings/) — explore Hannya masks, koi and the role of seasonal imagery.
+- [Tattoos and travel](https://tatseek.com/tattoo-travel/) — check local customs and venue policies by country.
 - [Why TatSeek](https://tatseek.com/why-tatseek/) — learn how our approach connects inspiration with artist discovery.
 
 ## For developers and AI agents
@@ -26,7 +28,7 @@ TatSeek provides a public, read-only JSON API for searching the catalogue. No AP
 | Start here | What you will find |
 |---|---|
 | [TatSeek API](https://github.com/tatseek-tattoo/tatseek-api) | Quick start, OpenAPI, working Python / JavaScript / shell examples, and an AI-agent integration guide |
-| [TatSeek Ontology](https://github.com/tatseek-tattoo/tatseek-ontology) | The closed tattoo vocabulary behind every filter: axes, terms, aliases, with a validator |
+| [TatSeek Ontology](https://github.com/tatseek-tattoo/tatseek-ontology) | Controlled vocabulary for describing tattoo imagery, with a JSON snapshot, schema and validator |
 | [Tattoo ink EU check](https://github.com/tatseek-tattoo/tattoo-ink-eu-check) | Is a pigment on an ink label restricted in the EU? Open list and a one-file checker |
 | [Agent-ready website](https://github.com/tatseek-tattoo/agent-ready-website) | What made AI assistants send people to a small site, with copy-ready templates |
 
@@ -36,5 +38,3 @@ more useful. We welcome bug reports, reasoned criticism, vocabulary proposals
 and collaboration through the API repository's Issues and pull requests.
 
 Tattoo photographs belong to their respective artists and rights holders. Public API access does not grant a licence to reuse the images.
-
-[Visit TatSeek](https://tatseek.com/) · [About](https://tatseek.com/about/)
