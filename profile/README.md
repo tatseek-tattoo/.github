@@ -20,6 +20,7 @@ TatSeek provides a public, read-only JSON API for searching the catalogue. No AP
 - [API and agent integration guide](https://tatseek.com/for-ai-agents/)
 - [OpenAPI documentation](https://tatseek.com/for-ai-agents/openapi/)
 - MCP server `https://tatseek.com/mcp`, listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=com.tatseek%2Ftatseek) as `com.tatseek/tatseek`
+- [TatSeek in the Claude connector directory](https://claude.ai/directory/tatseek) — add it to Claude in one click, no sign-in or key
 - [Tattoo ink label check (EU)](https://github.com/tatseek-tattoo/tattoo-ink-eu-check) — open pigment list and a one-file checker
 - [Agent-ready website](https://github.com/tatseek-tattoo/agent-ready-website) — how this site serves AI assistants, with templates
 
@@ -31,6 +32,12 @@ TatSeek provides a public, read-only JSON API for searching the catalogue. No AP
 | [TatSeek Ontology](https://github.com/tatseek-tattoo/tatseek-ontology) | Controlled vocabulary for describing tattoo imagery, with a JSON snapshot, schema and validator |
 | [Tattoo ink EU check](https://github.com/tatseek-tattoo/tattoo-ink-eu-check) | Is a pigment on an ink label restricted in the EU? Open list and a one-file checker |
 | [Agent-ready website](https://github.com/tatseek-tattoo/agent-ready-website) | What made AI assistants send people to a small site, with copy-ready templates |
+
+## Follow TatSeek
+
+[Instagram](https://www.instagram.com/tatseek.tattoo/) · [Threads](https://www.threads.com/@tatseek.tattoo) · [Facebook](https://www.facebook.com/profile.php?id=61597483082590) · [Pinterest](https://www.pinterest.com/tatseek/) · [TikTok](https://www.tiktok.com/@tatseek) · [X](https://x.com/tat_seek) · [Reddit](https://www.reddit.com/r/TattooSeek/)
+
+These are TatSeek's only official accounts; the same list is on [tatseek.com/contact](https://tatseek.com/contact/).
 
 These resources help you connect to the hosted TatSeek service. Try a small request,
 follow the original result links, and tell us what would make an integration
