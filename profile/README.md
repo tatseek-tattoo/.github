@@ -36,7 +36,7 @@ TatSeek provides a public, read-only JSON API for searching the catalogue. No AP
 
 ## Follow TatSeek
 
-[Instagram](https://www.instagram.com/tatseek.tattoo/) · [Facebook](https://www.facebook.com/profile.php?id=61597483082590) · [Threads](https://www.threads.com/@tatseek.tattoo) · [Pinterest](https://www.pinterest.com/tatseek/) · [TikTok](https://www.tiktok.com/@tatseek) · [X](https://x.com/tat_seek) · [Reddit](https://www.reddit.com/r/TattooSeek/)
+[Instagram](https://www.instagram.com/tatseek.tattoo/) · [Facebook](https://www.facebook.com/profile.php?id=61597483082590) · [Threads](https://www.threads.com/@tatseek.tattoo) · [Pinterest](https://www.pinterest.com/tatseek/) · [TikTok](https://www.tiktok.com/@tatseek) · [X](https://x.com/tat_seek)
 
 These are TatSeek's only official accounts; the same list is on [tatseek.com/contact](https://tatseek.com/contact/).
 
