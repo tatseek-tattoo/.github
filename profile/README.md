@@ -2,7 +2,9 @@
 
 ### Real tattoos. Credited artists. Better discovery.
 
-[TatSeek](https://tatseek.com/) is a free, independent catalogue of real tattoo work, artists and studios. Explore tattoos by style, subject, body placement and city, compare portfolios, and follow credited links to the people behind the work.
+[TatSeek](https://tatseek.com/) is a free, independent catalogue of real tattoos that helps you find the artist who can do yours. Every photo is credited to its artist and studio.
+
+Tattoos are described with the [TatSeek Ontology](https://github.com/tatseek-tattoo/tatseek-ontology): style, technique, placement, subject, colour, size and mood, and for most of them the elements shown and how much of the piece each one takes, so a search can tell a rose tattoo from a tattoo with a small rose in it.
 
 ## Explore TatSeek
 
